@@ -9,26 +9,26 @@ $on-palm: 600px;
 @import "minima";
 
 :root {
-  --paper: #f6f7fb;
+  --paper: #f8f6fc;
   --card: #ffffff;
-  --ink: #111827;
-  --muted: #5f6b85;
-  --line: #e2e7f0;
-  --accent: #2563eb;
-  --accent-soft: #e8f0ff;
+  --ink: #16111f;
+  --muted: #6b6280;
+  --line: #e8e2f2;
+  --accent: #7c3aed;
+  --accent-soft: #f1eaff;
   --serif: "Chakra Petch", system-ui, sans-serif;
   --tabbar-h: 64px;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #0b1020;
-    --card: #121a30;
-    --ink: #e6ecff;
-    --muted: #8f9bb8;
-    --line: #222c48;
-    --accent: #6aa8ff;
-    --accent-soft: #14213f;
+    --paper: #0b0712;
+    --card: #171024;
+    --ink: #ece6fa;
+    --muted: #9d92b5;
+    --line: #2a2040;
+    --accent: #b48cff;
+    --accent-soft: #1f1433;
   }
 }
 
@@ -80,9 +80,10 @@ a, button { touch-action: manipulation; }
 
 .site-title::before {
   content: "";
-  width: 1.1em;
-  height: 1.1em;
-  background: url("favicon.svg") center / contain no-repeat;
+  width: 1.5em;
+  height: 1.5em;
+  border-radius: 50%;
+  background: url("icon-192.png") center / contain no-repeat;
 }
 
 .page-content { padding: 24px 0 40px; }

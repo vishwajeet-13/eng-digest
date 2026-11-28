@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs>
- <radialGradient id="bg" cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#173070"/><stop offset=".55" stop-color="#0a1330"/><stop offset="1" stop-color="#03060f"/></radialGradient>
- <linearGradient id="fill" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#a9d2ff"/><stop offset="1" stop-color="#4f9dff"/></linearGradient>
- <filter id="glow" filterUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><feGaussianBlur stdDeviation="2.6" result="b"/><feFlood flood-color="#3d8bff"/><feComposite in2="b" operator="in" result="g"/><feMerge><feMergeNode in="g"/><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs><rect width="64" height="64" rx="15" fill="url(#bg)"/><g filter="url(#glow)"><path transform="translate(14.57 51.00) scale(0.05429 -0.05429)" d="M50 108V208H184V149L217 116H424L458 150V266L425 299H160L52 407V592L160 700H476L584 592V491H450V551L417 584H219L186 551V448L219 415H484L592 307V110L482 0H158Z" fill="url(#fill)"/></g></svg>
