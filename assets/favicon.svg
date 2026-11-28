@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs><radialGradient id="b" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ffe9a8"/><stop offset=".45" stop-color="#ffb02e"/><stop offset="1" stop-color="#f06a00"/></radialGradient></defs>
-  <circle cx="32" cy="32" r="30" fill="url(#b)"/>
-  <g fill="#e11d1d">
-    <path d="M22 16l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z"/>
-    <path d="M42 18l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z"/>
-    <path d="M22 36l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z"/>
-    <path d="M42 38l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z"/>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16244a"/><stop offset="1" stop-color="#0b1020"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <g fill="none" stroke="#6aa8ff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M19 32l13-12 13 12"/>
+    <path d="M19 45l13-12 13 12" stroke="#b9d6ff"/>
   </g>
-  <ellipse cx="22" cy="14" rx="8" ry="4" fill="#fff" opacity=".55"/>
 </svg>

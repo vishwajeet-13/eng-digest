@@ -34,7 +34,7 @@ title: "Week of <D Mon YYYY>"
 
 **This week in one line:** <one sentence>
 
-- **<Plain-English headline>** (<topic>): <one or two short sentences: what happened and why it matters>. [Read more](<url>)
+- *<topic: AI / Backend / Cloud / Security / ...>* **<Plain-English headline>** <one or two short sentences: what happened and why it matters>. [Read more](<url>)
 - ...
 ```
 
