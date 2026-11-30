@@ -1,3 +1,8 @@
+- date: 2026-11-30
+  topic: Computing history
+  title: "The first computer 'bug' was a real moth"
+  text: "In 1947, engineers found a moth stuck in a relay (a tiny electric switch) inside the Harvard Mark II computer. They taped it into their logbook as the 'first actual case of bug being found'. The word 'bug' for a software error was already in use, but this story made it famous."
+  link: https://en.wikipedia.org/wiki/Software_bug
 - date: 2026-11-29
   topic: Networking
   title: "The internet runs on undersea cables"
