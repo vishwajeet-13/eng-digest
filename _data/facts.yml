@@ -1,3 +1,8 @@
+- date: 2026-12-01
+  topic: Algorithms
+  title: "23 people are enough for a shared birthday"
+  text: "In a room of just 23 people, there is a better than 50% chance that two share a birthday. This feels wrong, but there are 253 pairs of people to compare. Programmers use the same maths to understand hash collisions, where two different inputs get the same short code."
+  link: https://en.wikipedia.org/wiki/Birthday_problem
 - date: 2026-11-30
   topic: Computing history
   title: "The first computer 'bug' was a real moth"
