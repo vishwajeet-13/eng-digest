@@ -1,3 +1,7 @@
+- date: 2026-12-02
+  topic: CPUs and hardware
+  title: "In one CPU tick, light travels only about 10 cm"
+  text: "A 3 GHz processor ticks 3 billion times per second (each tick is called a clock cycle). Light moves roughly 10 centimetres in that tiny time, and electrical signals are slower still. This is why chip designers keep parts close together: distance itself slows computers down."
 - date: 2026-12-01
   topic: Algorithms
   title: "23 people are enough for a shared birthday"
