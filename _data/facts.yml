@@ -1,3 +1,8 @@
+- date: 2026-12-03
+  topic: Databases
+  title: "SQL is over 50 years old and still everywhere"
+  text: "SQL (Structured Query Language), the language used to ask databases questions, was created at IBM in the early 1970s. Despite its age, it is still one of the most used languages today, powering everything from small apps to huge banks."
+  link: https://en.wikipedia.org/wiki/SQL
 - date: 2026-12-02
   topic: CPUs and hardware
   title: "In one CPU tick, light travels only about 10 cm"
