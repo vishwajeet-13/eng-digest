@@ -1,3 +1,8 @@
+- date: 2026-12-04
+  topic: Security
+  title: "Good websites add random 'salt' to your password"
+  text: "Before storing your password, a site turns it into a scrambled code with a one-way function called a hash. A 'salt' is extra random data mixed in first, so two people with the same password end up with different codes. This breaks attackers' ready-made lookup lists of common password hashes."
+  link: https://en.wikipedia.org/wiki/Salt_(cryptography)
 - date: 2026-12-03
   topic: Databases
   title: "SQL is over 50 years old and still everywhere"
