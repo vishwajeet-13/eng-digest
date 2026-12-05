@@ -1,3 +1,8 @@
+- date: 2026-12-05
+  topic: Operating systems
+  title: "Linux started as a student's hobby project"
+  text: "In 1991, a Finnish student named Linus Torvalds announced he was building a free operating system (the main software that manages a computer) 'just a hobby'. That kernel, the core part of the system, now runs most web servers, all Android phones, and the world's top supercomputers."
+  link: https://en.wikipedia.org/wiki/Linux
 - date: 2026-12-04
   topic: Security
   title: "Good websites add random 'salt' to your password"
