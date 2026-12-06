@@ -1,3 +1,8 @@
+- date: 2026-12-06
+  topic: Programming languages
+  title: "Python is named after a comedy show, not a snake"
+  text: "Its creator, Guido van Rossum, was reading scripts from the British comedy series Monty Python's Flying Circus when he picked the name in the late 1980s. The snake logo came later. This is why Python's example code often uses jokes like 'spam' instead of the usual 'foo'."
+  link: https://en.wikipedia.org/wiki/Python_(programming_language)
 - date: 2026-12-05
   topic: Operating systems
   title: "Linux started as a student's hobby project"
