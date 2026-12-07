@@ -1,3 +1,8 @@
+- date: 2026-12-07
+  topic: AI
+  title: "The 'Turing test' was originally a party game"
+  text: "In 1950, Alan Turing proposed the 'imitation game': a judge chats by text with a hidden human and a hidden machine, and tries to tell which is which. If the judge can't tell, the machine passes. Turing used it to sidestep the hard question 'can machines think?' and ask a simpler, testable one."
+  link: https://en.wikipedia.org/wiki/Turing_test
 - date: 2026-12-06
   topic: Programming languages
   title: "Python is named after a comedy show, not a snake"
