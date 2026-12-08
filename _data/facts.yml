@@ -1,3 +1,7 @@
+- date: 2026-12-08
+  topic: Networking
+  title: "The first message ever sent on the internet's ancestor was 'LO'"
+  text: "On 29 October 1969, a student at UCLA tried to send the word 'LOGIN' to a computer at Stanford over the ARPANET (the early network that grew into the internet). The system crashed after two letters, so the first message was just 'LO'. An hour later they fixed it and sent the full word."
 - date: 2026-12-07
   topic: AI
   title: "The 'Turing test' was originally a party game"
