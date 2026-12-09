@@ -1,3 +1,8 @@
+- date: 2026-12-09
+  topic: The internet
+  title: "The first web page is still online"
+  text: "In 1991, Tim Berners-Lee published the world's first website at CERN, a physics lab in Switzerland. It was a plain page explaining what the World Wide Web (a system of linked pages you view in a browser) was. Today it is still online at info.cern.ch."
+  link: https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web
 - date: 2026-12-08
   topic: Networking
   title: "The first message ever sent on the internet's ancestor was 'LO'"
