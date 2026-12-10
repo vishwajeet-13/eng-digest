@@ -1,3 +1,8 @@
+- date: 2026-12-10
+  topic: Computing history
+  title: "The first 'bug' report was a real moth"
+  text: "In 1947, engineers working on the Harvard Mark II computer found a moth stuck in one of its relays (electrical switches) and taped it into their logbook as the 'first actual case of bug being found'. The word 'bug' for a technical glitch was already in use, but this joke made it famous in computing."
+  link: https://en.wikipedia.org/wiki/Software_bug
 - date: 2026-12-09
   topic: The internet
   title: "The first web page is still online"
