@@ -1,3 +1,8 @@
+- date: 2026-12-11
+  topic: CPUs and hardware
+  title: "The first CPU chip had only 2,300 transistors"
+  text: "In 1971, Intel released the 4004, the first CPU (the 'brain' of a computer) on a single chip. It held about 2,300 transistors, tiny electrical switches that store and process data. Today's biggest chips pack tens of billions of them."
+  link: https://en.wikipedia.org/wiki/Intel_4004
 - date: 2026-12-10
   topic: Computing history
   title: "The first 'bug' report was a real moth"
