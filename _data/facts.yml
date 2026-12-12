@@ -1,3 +1,7 @@
+- date: 2026-12-12
+  topic: Databases
+  title: "SQL was originally called SEQUEL"
+  text: "In the 1970s, IBM researchers built a language for asking questions of a database (an organized store of data) and named it SEQUEL. The name was dropped because another company already held a trademark on it, so they shortened it to SQL. Many people still say 'sequel' out loud today."
 - date: 2026-12-11
   topic: CPUs and hardware
   title: "The first CPU chip had only 2,300 transistors"
