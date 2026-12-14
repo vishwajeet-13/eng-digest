@@ -1,3 +1,7 @@
+- date: 2026-12-14
+  topic: Security
+  title: "One student's experiment crashed a big chunk of the early internet"
+  text: "In 1988, a graduate student named Robert Morris released the first widely known worm (a program that copies itself from computer to computer). A bug made it copy itself far too often, and it slowed down or knocked out roughly 6,000 machines, about a tenth of the internet at the time. It led to the first conviction under the US computer fraud law and to the creation of the first computer emergency response team."
 - date: 2026-12-13
   topic: Algorithms
   title: "A famous route-finding algorithm was invented in 20 minutes"
