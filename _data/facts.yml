@@ -1,3 +1,7 @@
+- date: 2026-12-15
+  topic: Operating systems
+  title: "Linux began as a student's hobby project"
+  text: "In 1991, a 21-year-old Finnish student named Linus Torvalds announced he was working on a free operating system (the core software that manages a computer's hardware) 'just a hobby, won't be big and professional'. That hobby became Linux, which now runs most web servers and every Android phone."
 - date: 2026-12-14
   topic: Security
   title: "One student's experiment crashed a big chunk of the early internet"
