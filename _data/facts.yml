@@ -1,3 +1,8 @@
+- date: 2026-12-17
+  topic: AI
+  title: "The term 'artificial intelligence' was coined at a summer workshop"
+  text: "In 1956, a group of researchers gathered at Dartmouth College in the US for a summer workshop, and the proposal for it was the first to use the phrase 'artificial intelligence'. They hoped to make real progress on machines that learn and reason in about two months. It took far longer, and the workshop is now seen as the birth of AI as a field."
+  link: https://en.wikipedia.org/wiki/Dartmouth_workshop
 - date: 2026-12-16
   topic: Programming languages
   title: "Python is named after a comedy show, not a snake"
