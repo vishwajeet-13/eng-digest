@@ -1,3 +1,8 @@
+- date: 2026-12-18
+  topic: Networking
+  title: "The first message sent over ARPANET crashed after two letters"
+  text: "In 1969, researchers at UCLA tried to send the word 'LOGIN' to a computer at Stanford over ARPANET (the early network that grew into the internet). The system crashed after the first two letters, so the very first message ever sent was just 'LO'. They fixed the problem and sent the full word about an hour later."
+  link: https://en.wikipedia.org/wiki/ARPANET
 - date: 2026-12-17
   topic: AI
   title: "The term 'artificial intelligence' was coined at a summer workshop"
