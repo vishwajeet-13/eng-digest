@@ -1,3 +1,7 @@
+- date: 2026-12-19
+  topic: The internet
+  title: "The world's first website is still online"
+  text: "Tim Berners-Lee built the first website at CERN, a physics lab in Switzerland, and it went live in 1991. It explained what the World Wide Web (a system of linked pages you open in a browser) was and how to use it. A copy of that page can still be visited today at info.cern.ch."
 - date: 2026-12-18
   topic: Networking
   title: "The first message sent over ARPANET crashed after two letters"
