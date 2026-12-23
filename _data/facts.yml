@@ -1,3 +1,8 @@
+- date: 2026-12-23
+  topic: Algorithms
+  title: "A famous route-finding algorithm was designed in 20 minutes"
+  text: "In 1956, Dutch computer scientist Edsger Dijkstra worked out an algorithm (a step-by-step recipe for solving a problem) that finds the shortest path between two points. He later said he designed it in about twenty minutes while shopping with his fiancée, without pen and paper. Versions of it still help power route-finding in maps and network routing today."
+  link: https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 - date: 2026-12-22
   topic: Databases
   title: "SQL was originally called SEQUEL"
