@@ -1,3 +1,8 @@
+- date: 2026-12-24
+  topic: Security
+  title: "The first internet worm was written by a student in 1988"
+  text: "In 1988, a graduate student named Robert Morris released the Morris worm, a program that copies itself from computer to computer without help. A coding mistake made it re-infect machines over and over, slowing thousands of them (a notable share of the early internet) to a crawl. It led to the creation of the first computer emergency response team and made security a serious topic."
+  link: https://en.wikipedia.org/wiki/Morris_worm
 - date: 2026-12-23
   topic: Algorithms
   title: "A famous route-finding algorithm was designed in 20 minutes"
