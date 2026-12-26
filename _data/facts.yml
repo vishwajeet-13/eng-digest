@@ -1,3 +1,7 @@
+- date: 2026-12-26
+  topic: AI
+  title: "The first chatbot, ELIZA, was built in the 1960s"
+  text: "In 1966, MIT researcher Joseph Weizenbaum made ELIZA, a program that chatted by spotting keywords and turning your sentences back into questions (like a pretend therapist). It had no real understanding, yet many people felt it truly listened to them. Weizenbaum was surprised, and it became an early lesson about how easily we treat machines like people."
 - date: 2026-12-25
   topic: Operating systems
   title: "Linux began as a student's hobby project"
