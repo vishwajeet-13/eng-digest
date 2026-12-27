@@ -1,3 +1,7 @@
+- date: 2026-12-27
+  topic: Programming languages
+  title: "Python is named after a comedy show, not a snake"
+  text: "Guido van Rossum, who created Python in the late 1980s, named it after the British comedy series Monty Python's Flying Circus, which he was enjoying at the time. The snake logo came later. That playful spirit still shows up in Python's docs, which often use 'spam' and 'eggs' (a Monty Python joke) as example names."
 - date: 2026-12-26
   topic: AI
   title: "The first chatbot, ELIZA, was built in the 1960s"
