@@ -1,3 +1,7 @@
+- date: 2026-12-28
+  topic: The internet
+  title: "The @ in email addresses was picked in 1971"
+  text: "Engineer Ray Tomlinson sent the first network email in 1971 and chose the @ symbol to separate a person's name from the computer they used (the 'host'). He picked it because it was rarely used and read naturally as 'user at host'. Today billions of email addresses still follow his choice."
 - date: 2026-12-27
   topic: Programming languages
   title: "Python is named after a comedy show, not a snake"
