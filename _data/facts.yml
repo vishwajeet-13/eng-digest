@@ -1,3 +1,8 @@
+- date: 2026-12-29
+  topic: CPUs and hardware
+  title: "The first Intel CPU had just 2,300 transistors"
+  text: "Intel's 4004, released in 1971, was the first commercial microprocessor (a whole CPU, the 'brain' of a computer, on one tiny chip). It held about 2,300 transistors (tiny electronic switches). A modern phone chip packs well over ten billion of them."
+  link: https://en.wikipedia.org/wiki/Intel_4004
 - date: 2026-12-28
   topic: The internet
   title: "The @ in email addresses was picked in 1971"
