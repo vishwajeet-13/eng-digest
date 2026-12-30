@@ -1,3 +1,8 @@
+- date: 2026-12-30
+  topic: Computing history
+  title: "The first computer 'bug' was a real moth"
+  text: "In 1947, operators of the Harvard Mark II computer found a moth stuck in a relay (an electrical switch) that was making it fail. They taped the insect into their logbook and wrote 'first actual case of bug being found'. The word 'bug' for a computer error was already in use, but the story made 'debugging' famous."
+  link: https://en.wikipedia.org/wiki/Software_bug
 - date: 2026-12-29
   topic: CPUs and hardware
   title: "The first Intel CPU had just 2,300 transistors"
