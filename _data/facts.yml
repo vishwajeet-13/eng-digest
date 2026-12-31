@@ -1,3 +1,8 @@
+- date: 2026-12-31
+  topic: Networking
+  title: "The internet's 'birthday' was a one-day switch in 1983"
+  text: "On January 1, 1983, the ARPANET (the research network that grew into the internet) permanently switched to TCP/IP, the shared set of rules computers use to send data to each other. Every connected computer had to change over, so it was nicknamed 'flag day'. Machines that did not switch simply stopped talking to the network."
+  link: https://en.wikipedia.org/wiki/Internet_protocol_suite
 - date: 2026-12-30
   topic: Computing history
   title: "The first computer 'bug' was a real moth"
