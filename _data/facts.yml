@@ -1,3 +1,8 @@
+- date: 2027-01-01
+  topic: Databases
+  title: "SQL was first called SEQUEL, until a trademark got in the way"
+  text: "In the 1970s, IBM researchers created a language for asking databases (organized stores of data) questions, and named it SEQUEL, short for Structured English Query Language. Another company already owned that name as a trademark, so they dropped the vowels and it became SQL. Many people still pronounce it 'sequel' today."
+  link: https://en.wikipedia.org/wiki/SQL
 - date: 2026-12-31
   topic: Networking
   title: "The internet's 'birthday' was a one-day switch in 1983"
