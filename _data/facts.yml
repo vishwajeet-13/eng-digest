@@ -1,3 +1,8 @@
+- date: 2027-01-02
+  topic: Algorithms
+  title: "A famous shortest-path algorithm was invented in 20 minutes, without paper"
+  text: "In 1956, Dutch computer scientist Edsger Dijkstra designed an algorithm (a step-by-step recipe for solving a problem) for finding the shortest route between two points while sitting at a café with his fiancée. He said it took about twenty minutes and he worked it out without pencil and paper. Versions of it still help map apps and network routers pick good routes today."
+  link: https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 - date: 2027-01-01
   topic: Databases
   title: "SQL was first called SEQUEL, until a trademark got in the way"
